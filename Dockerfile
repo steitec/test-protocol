@@ -4,7 +4,7 @@
 #
 #   docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/data" ghcr.io/steitec/test-protocol \
 #       result.json --limits limits.toml -o protocol.html --pdf protocol.pdf
-FROM python:3.13-slim
+FROM python:3.15-slim
 LABEL org.opencontainers.image.source=https://github.com/steitec/test-protocol \
       org.opencontainers.image.description="Turn raw test results into a printable test protocol (HTML, PDF, JSON)" \
       org.opencontainers.image.licenses=MIT
